@@ -349,9 +349,9 @@ export default function App() {
     <div className="desk-grid min-h-screen px-3 py-5 sm:px-6 sm:py-10">
       <main className="mx-auto max-w-5xl">
         {/* Carcasa principal de la Pokédex */}
-        <div className="rounded-[28px] border-2 border-[#8c1818] bg-[#cc2929] p-4 shadow-[0_24px_50px_-12px_rgba(15,23,42,0.35),inset_0_2px_0_rgba(255,255,255,0.22)] sm:p-6">
+        <div className="rounded-[28px] border-2 border-[#166534] bg-[#15803d] p-4 shadow-[0_24px_50px_-12px_rgba(15,23,42,0.35),inset_0_2px_0_rgba(255,255,255,0.22)] sm:p-6">
           {/* Barra superior: Lente óptica + LEDs de estado reales */}
-          <header className="mb-5 flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#9e1d1d] pb-4">
+          <header className="mb-5 flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#14532d] pb-4">
             <div className="flex items-center gap-4">
               {/* Lente principal */}
               <div
@@ -399,7 +399,7 @@ export default function App() {
               <h1 className="font-display text-lg font-bold tracking-tight text-white sm:text-xl">
                 Pokédex
               </h1>
-              <span className="hidden rounded-full bg-black/20 px-2.5 py-0.5 text-xs font-medium text-red-100 sm:inline-block">
+              <span className="hidden rounded-full bg-black/20 px-2.5 py-0.5 text-xs font-medium text-emerald-100 sm:inline-block">
                 Atajos: ← → navegar · R aleatorio · / buscar
               </span>
             </div>
@@ -408,14 +408,14 @@ export default function App() {
           {/* Cuerpo doble: Visor izquierdo | Bisagra | Panel de análisis derecho */}
           <div className="grid gap-5 lg:grid-cols-[1fr_20px_1.1fr] lg:items-stretch">
             {/* PANEL IZQUIERDO */}
-            <section className="flex flex-col justify-between rounded-2xl border border-[#9e1d1d] bg-[#b82323] p-4 shadow-inner">
+            <section className="flex flex-col justify-between rounded-2xl border border-[#14532d] bg-[#166534] p-4 shadow-inner">
               {/* Marco claro de la pantalla */}
               <div className="rounded-2xl rounded-bl-[36px] border-2 border-slate-300 bg-[#f4f5f7] p-3.5 shadow-md sm:p-4">
                 {/* Indicadores superiores del marco */}
                 <div className="mb-2.5 flex h-6 items-center justify-between px-1">
                   <div className="flex gap-2">
-                    <span className="h-2 w-2 rounded-full bg-red-500" />
-                    <span className="h-2 w-2 rounded-full bg-red-500" />
+                    <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                    <span className="h-2 w-2 rounded-full bg-emerald-500" />
                   </div>
                   {pokemon && !loading && !error && (
                     <div className="flex items-center gap-1 rounded-md bg-slate-200/80 p-0.5 text-[11px] font-semibold text-slate-600">
@@ -575,8 +575,8 @@ export default function App() {
                 {/* Parte inferior del marco claro */}
                 <div className="mt-3 flex items-center justify-between px-2">
                   <span
-                    className={`h-3.5 w-3.5 rounded-full border border-red-900 transition ${
-                      isShiny ? "bg-amber-400" : "bg-red-600"
+                    className={`h-3.5 w-3.5 rounded-full border border-emerald-900 transition ${
+                      isShiny ? "bg-amber-400" : "bg-emerald-600"
                     }`}
                     title={isShiny ? "Modo variocolor activo" : "Color normal"}
                   />
@@ -611,7 +611,7 @@ export default function App() {
                         className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold shadow-xs transition focus-visible:outline-2 focus-visible:outline-sky-300 ${
                           isShiny
                             ? "border-amber-300 bg-amber-400 text-slate-950"
-                            : "border-red-950 bg-red-900/90 text-red-100 hover:bg-red-950"
+                            : "border-emerald-950 bg-emerald-900/90 text-emerald-100 hover:bg-emerald-950"
                         }`}
                       >
                         <Sparkles className="h-3.5 w-3.5" />
@@ -638,7 +638,7 @@ export default function App() {
 
                 {/* Cruceta (D-Pad): Izq/Der ±1, Arr/Abj ±10 */}
                 <div
-                  className="grid grid-cols-3 gap-0.5 rounded-xl bg-red-900/45 p-1"
+                  className="grid grid-cols-3 gap-0.5 rounded-xl bg-emerald-900/45 p-1"
                   role="group"
                   aria-label="Navegación rápida de Pokédex"
                 >
@@ -696,14 +696,14 @@ export default function App() {
             {/* BISAGRA CENTRAL */}
             <div
               aria-hidden="true"
-              className="hidden flex-col justify-between rounded-full border border-[#8c1818] bg-gradient-to-r from-[#9e1d1d] via-[#e03e3e] to-[#8c1818] py-8 shadow-inner lg:flex"
+              className="hidden flex-col justify-between rounded-full border border-[#14532d] bg-gradient-to-r from-[#14532d] via-[#22c55e] to-[#14532d] py-8 shadow-inner lg:flex"
             >
-              <span className="h-4 w-full border-y border-red-950/60 bg-red-950/40" />
-              <span className="h-4 w-full border-y border-red-950/60 bg-red-950/40" />
+              <span className="h-4 w-full border-y border-emerald-950/60 bg-emerald-950/40" />
+              <span className="h-4 w-full border-y border-emerald-950/60 bg-emerald-950/40" />
             </div>
 
             {/* PANEL DERECHO */}
-            <section className="flex flex-col justify-between gap-3.5 rounded-2xl border border-[#9e1d1d] bg-[#b82323] p-4 shadow-inner">
+            <section className="flex flex-col justify-between gap-3.5 rounded-2xl border border-[#14532d] bg-[#166534] p-4 shadow-inner">
               {/* Buscador */}
               <form onSubmit={handleSubmit} className="flex gap-2">
                 <div className="relative flex-1">
@@ -751,7 +751,7 @@ export default function App() {
                       className={`cursor-pointer rounded-full px-2.5 py-1 text-xs font-medium capitalize transition focus-visible:outline-2 focus-visible:outline-sky-300 ${
                         active
                           ? "bg-white text-slate-900 shadow-xs"
-                          : "bg-red-950/55 text-red-100 hover:bg-red-950/80"
+                          : "bg-emerald-950/55 text-emerald-100 hover:bg-emerald-950/80"
                       }`}
                     >
                       {item.name}
